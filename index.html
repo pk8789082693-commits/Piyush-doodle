@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Home | Piyush Kumar, Software Tester</title>
+<meta name="description" content="Piyush Kumar, software tester with 3 years of manual and automation testing experience.">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>🐞</text></svg>">
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@500;800&family=Inter:wght@400;600&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#0b1020;--card:#151c36;--ink:#f1f4ff;--muted:#a3aed0;--line:#2a3560;--c1:#8b5cf6;--c2:#22d3ee;--c3:#f472b6;--c4:#a3e635;--g:linear-gradient(120deg,var(--c1),var(--c2))}
+[data-theme=light]{--bg:#f4f6ff;--card:#fff;--ink:#141a3a;--muted:#555f85;--line:#d9def5;--c1:#6d3df0;--c2:#0891b2;--c3:#db2777;--c4:#4d7c0f}
+*{box-sizing:border-box;margin:0;padding:0}html{scroll-behavior:smooth}
+body{background:var(--bg);color:var(--ink);font:16px/1.65 Inter,system-ui,sans-serif;background-image:radial-gradient(circle at 12% 0,#8b5cf633,transparent 40%),radial-gradient(circle at 90% 20%,#22d3ee22,transparent 40%);background-attachment:fixed}
+.wrap{max-width:1080px;margin:auto;padding:0 20px}main{padding-bottom:50px}
+h1,h2,h3,.logo{font-family:'Bricolage Grotesque',system-ui,sans-serif;line-height:1.15}
+h2{font-size:1.8rem;margin:0 0 18px}h4{margin:16px 0 4px;color:var(--c2)}p{color:var(--muted)}
+nav{position:sticky;top:0;z-index:5;background:color-mix(in srgb,var(--bg) 88%,transparent);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+nav .wrap{display:flex;align-items:center;justify-content:space-between;gap:10px;padding-top:10px;padding-bottom:10px;flex-wrap:wrap}
+.logo{font-size:1.25rem;font-weight:800;text-decoration:none;color:var(--ink)}.logo em{font:600 .7rem Inter;background:var(--g);color:#fff;padding:2px 9px;border-radius:99px;margin-left:6px;font-style:normal}
+.links{display:flex;align-items:center;gap:4px 14px;flex-wrap:wrap}.links a{color:var(--muted);text-decoration:none;font-weight:600;font-size:.92rem}.links a:hover,.links a.on{color:var(--c2)}
+#menu{display:none}button{font:inherit;cursor:pointer;color:inherit}
+.tg{border:1px solid var(--line);background:var(--card);border-radius:99px;padding:5px 14px}
+.hero{padding:64px 0 24px}.hero small{color:var(--c4);font-weight:600;letter-spacing:.08em}
+h1{font-size:clamp(2.2rem,6vw,4rem);margin:10px 0 16px}h1 span{background:linear-gradient(120deg,var(--c3),var(--c1),var(--c2));-webkit-background-clip:text;background-clip:text;color:transparent}
+h1.pt{font-size:clamp(2rem,5vw,2.8rem);margin:44px 0 18px}h1 small{font:400 1rem Inter;color:var(--muted)}
+.btn{display:inline-block;margin:20px 10px 0 0;padding:11px 22px;border:0;border-radius:10px;background:var(--g);color:#fff;font-weight:600;text-decoration:none}.btn.ghost{background:none;border:2px solid var(--c1);color:var(--ink)}.btn:hover{transform:translateY(-2px)}
+.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(190px,1fr));gap:16px;margin:30px 0}
+.stat,.card,.panel{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:20px}
+.stat{border-top:4px solid var(--k);transition:.2s}.stat:hover,.card:hover{transform:translateY(-5px)}.stat b{display:block;font:800 2.5rem 'Bricolage Grotesque',sans-serif;color:var(--k)}
+.panel{margin-bottom:16px}.panel .btn{margin-top:12px}
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:16px}
+.card{border-top:4px solid var(--k);text-align:left;color:inherit;text-decoration:none;transition:.2s;display:block}.card .more{display:none;margin-top:10px;color:var(--k);font-weight:600}.card.open .more{display:block}
+.tabs{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:16px}.tab{border:1px solid var(--line);background:none;border-radius:99px;padding:7px 18px;font-weight:600}.tab.on{background:var(--g);color:#fff;border-color:transparent}
+.skills{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:10px;list-style:none;margin-top:10px}.skills li{padding:11px 14px;border-radius:10px;background:color-mix(in srgb,var(--c1) 14%,transparent);border-left:4px solid var(--c3)}
+.chips{display:flex;flex-wrap:wrap;gap:10px}.chip{border:1px solid var(--k);color:var(--k);border-radius:99px;padding:6px 15px;font-weight:600;background:none;transition:.2s}.chip:hover{background:var(--k);color:#fff;transform:scale(1.07)}
+.bar{height:12px;border-radius:9px;background:var(--line);overflow:hidden;margin:14px 0 10px}.bar i{display:block;height:100%;width:0;background:linear-gradient(90deg,var(--c4),var(--c2),var(--c1));transition:width .5s}
+#log{list-style:none;font-family:ui-monospace,monospace;font-size:.9rem;min-height:90px}#log b{color:var(--c4)}
+.badge{display:inline-block;font:700 .72rem Inter;letter-spacing:.05em;padding:3px 10px;border-radius:99px;margin-bottom:8px;background:var(--line)}
+.badge.pass{background:#16a34a33;color:var(--c4)}.badge.fail{background:#e11d4833;color:var(--c3)}.badge.blocked,.badge.warn{background:#f59e0b33;color:#f59e0b}.badge.info{background:#22d3ee33;color:var(--c2)}
+.scroll{overflow-x:auto}table{width:100%;border-collapse:collapse;background:var(--card);border-radius:14px;overflow:hidden}th,td{padding:12px 14px;text-align:left;border-bottom:1px solid var(--line)}th{background:color-mix(in srgb,var(--c1) 22%,var(--card))}td .badge{margin:0}
+.flow{display:flex;flex-wrap:wrap;gap:10px}.flow div{flex:1 1 140px;background:var(--card);border:1px solid var(--line);border-top:4px solid var(--c2);border-radius:12px;padding:14px;font-weight:600;text-align:center}.flow b{display:block;color:var(--c1);font-size:1.4rem}.flow.bug div{border-top-color:var(--c3)}
+.report .rh{display:flex;justify-content:space-between;gap:10px;flex-wrap:wrap;align-items:center}.meta{display:flex;flex-wrap:wrap;gap:8px 22px;margin:12px 0;color:var(--muted)}.meta b{color:var(--ink)}.report ol{padding-left:22px;color:var(--muted)}
+footer{padding:26px;text-align:center;color:var(--muted);border-top:1px solid var(--line)}footer a{color:var(--c2)}
+@media(max-width:820px){#menu{display:block}.links{display:none;width:100%}.links.show{display:flex;flex-direction:column;align-items:flex-start;padding:8px 0}}
+@media(prefers-reduced-motion:reduce){*{transition:none!important}}
+</style></head><body>
+<nav><div class="wrap"><a class="logo" href="index.html">🐞 Piyush Kumar <em>QA Tester</em></a>
+<button class="tg" id="menu" aria-label="Menu">Menu</button><div class="links" id="links"><a href="index.html" class="on">Home</a><a href="about.html">About</a><a href="skills.html">Skills & Tools</a><a href="projects.html">Projects</a><a href="process.html">Testing Process</a><a href="test-cases.html">Test Cases</a><a href="bug-report.html">Bug Report</a><a href="contact.html">Contact</a><button class="tg" id="theme">Light / Dark</button></div></div></nav>
+<main class="wrap">
+<header class="hero"><small>SOFTWARE TESTER · MANUAL + AUTOMATION</small>
+<h1>I find the <span>bugs</span> before your users do.</h1>
+<p>Hi, I'm Piyush Kumar. I have 3 years of experience testing web applications at SPPU EDUTECH Foundation, including SPPU and Maharashtra government websites.</p>
+<a class="btn" href="bug-report.html">See a sample bug report</a><a class="btn ghost" href="contact.html">Contact me</a></header>
+<div class="stats">
+<div class="stat" style="--k:var(--c1)"><b data-n="3">0</b>Years of experience</div>
+<div class="stat" style="--k:var(--c2)"><b data-n="2">0</b>Manual and automation testing</div>
+<div class="stat" style="--k:var(--c3)"><b data-n="3">0</b>Project groups</div>
+<div class="stat" style="--k:var(--c4)"><b data-n="15">0</b>Tools I work with</div></div>
+<div class="panel"><h3>Latest test run: this profile</h3><div class="bar"><i id="fill"></i></div><ul id="log"></ul><button class="btn" id="run">Run tests</button></div>
+<h2 style="margin-top:40px">Explore</h2>
+<div class="cards">
+<a class="card" style="--k:var(--c1)" href="process.html"><h3>Testing Process</h3><p>How I test, from requirements to bug retest.</p></a>
+<a class="card" style="--k:var(--c2)" href="test-cases.html"><h3>Sample Test Cases</h3><p>Filterable table of test cases with pass and fail status.</p></a>
+<a class="card" style="--k:var(--c3)" href="bug-report.html"><h3>Sample Bug Report</h3><p>How I write a clear, reproducible defect.</p></a></div></main>
+<footer>© 2026 Piyush Kumar · Software Tester · <a href="contact.html">Contact</a></footer>
+<script>
+const $=s=>document.querySelector(s),$$=s=>document.querySelectorAll(s);
+try{const t=localStorage.getItem('theme');if(t)document.documentElement.dataset.theme=t}catch(e){}
+$('#theme').onclick=()=>{const d=document.documentElement,n=d.dataset.theme==='light'?'dark':'light';d.dataset.theme=n;try{localStorage.setItem('theme',n)}catch(e){}};
+$('#menu').onclick=()=>$('#links').classList.toggle('show');
+$$('[data-n]').forEach(e=>{const n=+e.dataset.n;let i=0;const t=setInterval(()=>{e.textContent=++i;if(i>=n)clearInterval(t)},700/n)});
+const S={m:['Test case design and execution','Functional testing','Regression testing','Exploratory testing','Bug reporting and retesting'],a:['Writing automated test scripts','Automating regression suites','API test automation','Analysing test results','Maintaining scripts as features change']};
+function tabs(sel,fn){$$(sel).forEach(b=>b.onclick=()=>{$$(sel).forEach(x=>x.classList.remove('on'));b.classList.add('on');fn(b)})}
+if($('#sk')){const sk=k=>$('#sk').innerHTML=S[k].map(x=>'<li>'+x+'</li>').join('');sk('m');tabs('.tab[data-t]',b=>sk(b.dataset.t))}
+if($('#run')){$('#run').onclick=()=>{const all=[...S.m,...S.a];$('#log').innerHTML='';$('#fill').style.width='0';all.forEach((x,i)=>setTimeout(()=>{$('#log').insertAdjacentHTML('beforeend','<li><b>PASS</b> '+x+'</li>');$('#fill').style.width=((i+1)/all.length*100)+'%'},400*(i+1)))}}
+if($('#chips')){const T=[['Automation','Selenium WebDriver','var(--c1)'],['Automation','Playwright','var(--c1)'],['Automation','TestNG','var(--c1)'],['API and performance','Postman','var(--c2)'],['API and performance','JMeter','var(--c2)'],['Management','Jira','var(--c3)'],['Management','TestRail','var(--c3)'],['Code','Java','var(--c4)'],['Code','SQL','var(--c4)'],['Code','Git','var(--c4)'],['Code','GitHub','var(--c4)'],['Code','Jenkins','var(--c4)'],['Browser','Chrome DevTools','var(--c2)'],['Browser','Lighthouse','var(--c2)'],['Browser','BrowserStack','var(--c2)']];
+const chips=c=>$('#chips').innerHTML=T.filter(t=>c==='All'||t[0]===c).map(t=>'<button class="chip" style="--k:'+t[2]+'">'+t[1]+'</button>').join('');
+$('#tf').innerHTML=['All',...new Set(T.map(t=>t[0]))].map((c,i)=>'<button class="tab'+(i?'':' on')+'">'+c+'</button>').join('');chips('All');tabs('#tf .tab',b=>chips(b.textContent))}
+$$('button.card').forEach(c=>c.onclick=()=>c.classList.toggle('open'));
+if($('#tb'))tabs('#cf .tab',b=>$$('#tb tr').forEach(r=>r.hidden=b.textContent!=='All'&&r.dataset.s!==b.textContent));
+</script></body></html>
